@@ -84,4 +84,22 @@ This is the final Base64-encoded part of the flag. Decode it , this gives us the
 
 ---
 
+<img width="1128" height="173" alt="Screenshot 2026-12-19 150315" src="https://github.com/user-attachments/assets/4e4df70e-6ece-491b-8018-26ab255e5a6f" />
+
+---
+
+<img width="1488" height="683" alt="Screenshot 2026-12-19 142815" src="https://github.com/user-attachments/assets/b41ecd59-7f53-470e-9b73-9dd513236720" />
+
+---
+
+<img width="1032" height="127" alt="Screenshot 2026-12-19 150330" src="https://github.com/user-attachments/assets/f264e899-5963-4639-8623-ef16eae54067" />
+
+---
+
+<img width="1508" height="833" alt="Screenshot 2026-12-19 142919" src="https://github.com/user-attachments/assets/0975dbc7-e1e9-4970-90b6-bc40f1720611" />
+
+---
+
+
+
 
