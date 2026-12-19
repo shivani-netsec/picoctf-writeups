@@ -75,3 +75,13 @@ This is the final Base64-encoded part of the flag. Decode it , this gives us the
 ---
 
 ##  Screenshots
+
+<img width="1153" height="218" alt="Screenshot 2026-12-19 150300" src="https://github.com/user-attachments/assets/6c64dd79-ff78-42cf-b10d-216e20158a37" />
+
+---
+
+<img width="1506" height="787" alt="Screenshot 2026-12-19 142607" src="https://github.com/user-attachments/assets/2cd4c64b-4d5e-4754-beff-50d9ea2c9c87" />
+
+---
+
+
