@@ -29,6 +29,15 @@ Run the following command:
 
 Check the output displayed in the terminal. The command extracts readable text from the image file, and the flag appears directly in the output.
 
+---
 
 ## Screenshots
+
+<img width="1278" height="349" alt="image" src="https://github.com/user-attachments/assets/f8a09bc5-d877-43ac-b040-d0e6d8a2650b" />
+
+---
+
+<img width="1252" height="455" alt="image" src="https://github.com/user-attachments/assets/73b6f62d-9fa9-40db-b842-740cb8c28bd8" />
+
+
 
